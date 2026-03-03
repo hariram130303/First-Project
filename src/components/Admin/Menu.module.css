@@ -1,0 +1,6 @@
+.menuPage{padding:12px}
+.menuGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:#fff;padding:12px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+.imageBox{height:110px;border-radius:8px;background:#f1f3f4;margin-bottom:10px;display:flex;align-items:center;justify-content:center}
+.info h4{margin:0 0 6px}
+.info p{margin:4px 0;color:#555}

@@ -1,0 +1,10 @@
+.tablesPage{padding:12px;background:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px}
+.tableCard{padding:14px;border-radius:8px;display:flex;align-items:center;justify-content:center;position:relative;background:#fff}
+.available{background:#fff;border:1px solid #e6e9e8}
+.reserved{background:#22c55e;color:#fff}
+.del{position:absolute;top:6px;right:6px;border:none;background:transparent;cursor:pointer}
+.addCard{display:flex;align-items:center;justify-content:center;border:2px dashed #d1d5db;border-radius:8px;padding:8px;background:#f8faf8}
+.addInner{display:flex;flex-direction:column;gap:6px;width:100%}
+.addInner input,.addInner select{padding:6px;border-radius:6px;border:1px solid #e6e9e8}
+.addInner button{background:#22c55e;color:white;border:none;padding:8px;border-radius:6px;cursor:pointer}

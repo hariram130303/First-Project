@@ -1,0 +1,10 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  gap: 18px;
+  background: #f6f9f7;
+}
+.main {
+  flex: 1;
+  padding: 20px;
+}

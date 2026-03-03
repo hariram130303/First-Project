@@ -1,0 +1,23 @@
+.dashboard{padding:20px;background:#f6f9f7;min-height:100vh;color:#222;}
+.topBar{margin-bottom:12px}.filterInput{width:100%;max-width:420px;padding:10px 14px;border:1px solid #e5e7eb;border-radius:10px}
+.sectionTitle{font-size:18px;margin-bottom:12px}
+.cardsGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}
+.card{background:#fff;padding:14px;border-radius:10px;display:flex;align-items:center;gap:12px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+.icon{color:#22c55e}
+.analyticsGrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-bottom:24px}
+.chartCard{background:#fff;border-radius:10px;padding:12px}
+.cardHeader{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.dropdown{border:1px solid #e5e7eb;padding:6px;border-radius:8px}
+.orderContent{display:flex;justify-content:space-between;align-items:center}
+.orderValues{display:flex;flex-direction:column;gap:8px}
+.pieChart{width:120px;height:120px}
+.legend{display:flex;gap:10px;font-size:12px;color:#555}
+.dotGreen,.dotGray{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px}
+.dotGreen{background:#22c55e}.dotGray{background:#cbd5d1}
+.tablesGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.tableBox{padding:8px;border-radius:8px;text-align:center;font-weight:600}
+.available{background:#f3f4f6;border:1px solid #e6e9e8}
+.reserved{background:#22c55e;color:white}
+.tableSection{background:#fff;padding:12px;border-radius:10px}
+.dataTable{width:100%;border-collapse:collapse}
+.dataTable th,.dataTable td{padding:10px;border-bottom:1px solid #eee}
